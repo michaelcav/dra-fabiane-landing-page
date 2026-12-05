@@ -1,0 +1,22 @@
+/* The original Elora composition, with a new Auren emblem and wordmark. */
+.brand{display:inline-flex;align-items:center;justify-content:center;width:182px;height:48px;flex-shrink:0}
+.brand>img{display:block;width:100%;height:auto;object-fit:contain}
+.footer-brand{width:190px;height:50px;align-items:center;margin-bottom:18px}
+.story-wordmark{font-family:var(--sans);font-size:82px;font-weight:400;letter-spacing:10px}
+.footer-large{font-family:var(--sans);font-size:clamp(100px,20vw,300px);font-weight:400;line-height:.9;letter-spacing:.07em;padding-left:.07em;margin-top:14px}
+.story-principles strong{font-size:21px}
+.hero h1{font-size:clamp(64px,5.9vw,88px)}
+.retreat-copy h2 br:nth-child(1){display:block}
+/* Two complete slides plus 40% of the third; native touch scrolling on mobile. */
+#gallery .gallery-track{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;margin-right:0;padding:0 0 5px}
+#gallery .space-card{display:grid;grid-template-columns:1fr 1fr;flex:0 0 calc((100% - 48px)/2.4);min-width:0;max-width:none;width:calc((100% - 48px)/2.4);min-height:380px}
+#gallery .space-card-copy{padding:28px 24px;min-width:0}
+#gallery .space-card h3{font-size:30px}
+#gallery .gallery-status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:1100px){#gallery .space-card{grid-template-columns:1fr;grid-template-rows:240px auto;min-height:0}#gallery .space-card>img{height:240px;min-height:0}#gallery .space-card-copy{padding:26px}#gallery .space-card h3{font-size:32px}}
+@media(max-width:640px){#gallery .space-card{flex-basis:100%;width:100%}#gallery .space-card-copy{padding:25px}#gallery .space-card h3{font-size:35px}}
+@media(min-width:1600px){.hero h1{font-size:95px}.footer-large{font-size:302px}}
+@media(max-width:1190px){.brand{width:160px;height:43px}.footer-brand{width:175px;height:45px}.hero h1{font-size:72px}.footer-large{font-size:19.5vw;letter-spacing:.06em}}
+@media(max-width:900px){.brand{width:153px;height:40px;align-items:center}.footer-brand{width:165px;height:43px}.hero h1{font-size:70px}.story-wordmark{font-size:72px;letter-spacing:9px}.story-principles strong{font-size:19px}}
+@media(max-width:600px){.brand{width:123px;height:34px}.footer-brand{width:150px;height:40px}.hero h1{font-size:clamp(45px,11.5vw,67px);letter-spacing:-1.6px}.hero-content{bottom:118px}.hero-description{max-width:310px}.hero-community{left:25px}.story-wordmark{font-size:68px;letter-spacing:9px;top:27px}.footer-large{font-size:19.8vw;letter-spacing:.045em;margin-top:6px}.story-principles strong{font-size:19px}.retreat-copy h2 br:nth-child(2){display:block}.closing h2{font-size:39px}.testimonial-intro h2 br:nth-child(2){display:block}}
+@media(max-width:360px){.brand{width:105px;height:30px}.header{gap:9px;margin-inline:18px}.header-book{font-size:7px;padding-inline:10px;gap:5px}.header-book>svg{width:12px}.hero h1{font-size:43px}.hero-content{left:22px;right:15px}.footer-brand{width:125px;height:35px}.story-principles strong{font-size:17px}.closing h2{font-size:35px}}

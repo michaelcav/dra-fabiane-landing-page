@@ -1,0 +1,10 @@
+﻿.tools/
+.qa/
+node_modules/
+site.zip
+.openai/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
